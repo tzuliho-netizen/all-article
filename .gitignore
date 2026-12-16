@@ -1,0 +1,8 @@
+# Files over 100 MB cannot go to GitHub
+2022_ EM_The effect of language on financial inclusion/數據相關/Variables/1._The Global Findex database 2025/WB_FINDEX.csv
+
+# System and temporary files
+desktop.ini
+Thumbs.db
+~$*
+*.tmp
